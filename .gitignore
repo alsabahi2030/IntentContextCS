@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.env
+data/raw/repos/
+models/*.pt
+outputs/
+*.log
+.DS_Store

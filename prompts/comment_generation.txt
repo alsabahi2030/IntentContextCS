@@ -1,0 +1,9 @@
+You are an expert programmer. Given a target method, a specific intent, and candidate contexts, generate a concise comment.
+
+The generated comment should {intent_description}.
+
+### Target Method:
+{method_code}
+
+### Candidate Contexts
+{contexts_block}

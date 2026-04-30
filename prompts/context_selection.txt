@@ -1,0 +1,30 @@
+You are an expert programmer with deep expertise in understanding and summarizing Java code.
+
+Given a target method, its corresponding comment with a specific intent, and several available contexts, your task is to identify which contexts are helpful for generating an intent-specific comment.
+
+### Target Method:
+{method_code}
+
+### Summarization Intent: {intent_description}
+
+### Reference Comment:
+{reference_comment}
+
+### Available Contexts
+
+#### Class Attribute Context:
+{class_attribute_context}
+
+#### Sibling Context:
+{sibling_context}
+
+#### Caller Context:
+{caller_context}
+
+#### Callee Context:
+{callee_context}
+
+#### Project Context:
+{project_context}
+
+Selected Contexts: [ContextType1, ContextType2]
